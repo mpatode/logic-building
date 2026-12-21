@@ -1,0 +1,26 @@
+import java.util.ArrayList;
+
+class program411
+{
+    public static void main(String A[])
+    {
+        ArrayList <Float> aobj = new ArrayList<Float>(); //<Wrapper class>
+
+        aobj.add(10.5f);
+        aobj.add(20.5f);
+        aobj.add(30.5f);
+        aobj.add(40.5f);
+        aobj.add(50.5f);
+
+        System.out.println(aobj);
+        System.out.println(aobj.size());
+        System.out.println(aobj.contains(70.5));
+        System.out.println(aobj.get(2));
+        aobj.remove(2);
+
+        System.out.println(aobj);
+
+    }
+
+    
+}
