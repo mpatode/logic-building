@@ -1,0 +1,40 @@
+
+// Doubly CIRCULAR Linked List in C++
+
+#include <iostream>
+using namespace std;
+
+#pragma pack(1)
+struct node
+{
+    int data;
+    struct node *next;
+};
+
+class DoublyCL()
+    public:
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        void InsertFirst()
+        {}
+        int Count()
+        {}
+
+
+int main()
+{
+    DoublyCL obj;
+
+    return EXIT_SUCCESS;
+}
+
